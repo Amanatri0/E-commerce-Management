@@ -1,0 +1,15 @@
+E:\c#\ProductManagement.Application\bin\Debug\net9.0\ProductManagement.Application.deps.json
+E:\c#\ProductManagement.Application\bin\Debug\net9.0\ProductManagement.Application.dll
+E:\c#\ProductManagement.Application\bin\Debug\net9.0\ProductManagement.Application.pdb
+E:\c#\ProductManagement.Application\bin\Debug\net9.0\ProductManagement.Domain.dll
+E:\c#\ProductManagement.Application\bin\Debug\net9.0\ProductManagement.Domain.pdb
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.csproj.AssemblyReference.cache
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.AssemblyInfoInputs.cache
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.AssemblyInfo.cs
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.csproj.CoreCompileInputs.cache
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductM.070BD2B7.Up2Date
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.dll
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\refint\ProductManagement.Application.dll
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ProductManagement.Application.pdb
+E:\c#\ProductManagement.Application\obj\Debug\net9.0\ref\ProductManagement.Application.dll
